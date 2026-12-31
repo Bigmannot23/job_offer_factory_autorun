@@ -1,21 +1,14 @@
 {
   "name": "Job Offer Factory",
-  "description": "Turn job descriptions into tailored applications on autopilot. The pipeline parses job postings, scores fit, generates custom resumes and cover letters and logs each application so you can apply to more roles with less effort.",
+  "description": "Archived 2025 prototype. The archive contains five application records and examples of tailored résumés, cover letters, outreach drafts and follow-up calendars. A status in a tracker does not verify submission, interview results or time saved. The public files do not reproduce the full process that produced the examples.",
   "usage": [
-    "Clone this repository and install dependencies.",
-    "Gather a set of job postings (CSV, JSON or scraped).",
-    "Run the pipeline: parse postings, score fit, generate resumes and cover letters.",
-    "Review and send applications; check the generated dashboard for progress."
+    "The example prompt describes the writing task. Compare the structure of the drafts with the tracker preview. Treat all materials as examples and verify any claims before reuse."
   ],
   "architecture": [
-    "Job description parsing extracts key requirements and keywords.",
-    "Fit scoring uses heuristics or models to assess how well you match a posting.",
-    "Automated document generation crafts tailored resumes and cover letters.",
-    "Application logging records each submission and its status for analysis.",
-    "Modular pipeline: each stage can be replaced or extended."
+    "Application preparation and workflow design"
   ],
-  "inputs": "Project-specific inputs (see usage)",
-  "outputs": "Project-specific outputs (see usage)",
+  "inputs": "Job descriptions and candidate profiles",
+  "outputs": "Example application materials and tracking records",
   "tags": [
     "job",
     "offer",

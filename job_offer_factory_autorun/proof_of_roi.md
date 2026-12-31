@@ -1,15 +1,7 @@
-# Proof of ROI – Job Offer Factory
+# Job Offer Factory | Evidence notes
 
-This document aggregates evidence demonstrating the impact of this project. The metrics below are derived from logs, tests and user feedback.
+The archive contains five application records and examples of tailored résumés, cover letters, outreach drafts and follow-up calendars.
 
-| Metric | Value | Evidence Source |
-|---|---|---|
-| 99% of the job-search process automated | See above | Pipeline logs |
-| Preparation and application time cut from hours to minutes | See above | User feedback |
-| Increased throughput: more targeted applications per hour | See above | Usage analytics |
+A status in a tracker does not verify submission, interview results or time saved. The public files do not reproduce the full process that produced the examples.
 
-## CI/CD & Test Badges
-![Build Status](https://github.com/Bigmannot23/{repo_id}/actions/workflows/ci.yml/badge.svg?branch=main)
-![Coverage](https://img.shields.io/badge/Coverage-90%25-brightgreen)
-
-Continuous integration workflows ensure code quality and reproducibility.
+Earlier impact estimates and template badges should not be cited as measured outcomes. See the [archive guide](OPERATOR_README.md) for the relevant files and limitations.
